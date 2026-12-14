@@ -1,5 +1,24 @@
 [
   {
+    "id": "prop-trading-challenge-hub-discord-19",
+    "title": "Equities & Market Structure Guild",
+    "platform": "Discord",
+    "category": "Equities",
+    "memberCount": "110,000+ members",
+    "description": "Live market commentary during market hours, key level alerts, and economic calendar breakdowns.",
+    "joinUrl": "https://discord.gg/stocks",
+    "tags": [
+      "equities",
+      "economic-calendar",
+      "live-alerts",
+      "discord"
+    ],
+    "verified": true,
+    "featured": true,
+    "isTodaysPick": true,
+    "lastUpdated": "2026-12-14"
+  },
+  {
     "id": "prop-trading-challenge-hub-discord-18",
     "title": "Forex Signals & Market Structure Discord",
     "platform": "Discord",
@@ -15,7 +34,7 @@
     ],
     "verified": true,
     "featured": true,
-    "isTodaysPick": true,
+    "isTodaysPick": false,
     "lastUpdated": "2026-12-10"
   },
   {
@@ -701,24 +720,6 @@
     "featured": true,
     "isTodaysPick": false,
     "lastUpdated": "2026-09-13"
-  },
-  {
-    "id": "prop-trading-challenge-hub-discord-19",
-    "title": "Equities & Market Structure Guild",
-    "platform": "Discord",
-    "category": "Equities",
-    "memberCount": "110,000+ members",
-    "description": "Live market commentary during market hours, key level alerts, and economic calendar breakdowns.",
-    "joinUrl": "https://discord.gg/stocks",
-    "tags": [
-      "equities",
-      "economic-calendar",
-      "live-alerts",
-      "discord"
-    ],
-    "verified": true,
-    "featured": false,
-    "isTodaysPick": false
   },
   {
     "id": "prop-trading-challenge-hub-discord-22",
